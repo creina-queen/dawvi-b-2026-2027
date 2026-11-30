@@ -3,7 +3,7 @@ package matrius;
 import java.util.Scanner;
 
 public class QuadratMagic {
-
+// Resolt per GERARD
 	public static void main(String[] args) {
 		Scanner sc = new Scanner(System.in);
 
