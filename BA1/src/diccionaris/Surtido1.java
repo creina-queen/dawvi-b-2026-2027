@@ -1,4 +1,4 @@
-package matrius;
+package diccionaris;
 
 import java.util.HashMap;
 import java.util.Map;
